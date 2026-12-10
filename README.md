@@ -8,7 +8,7 @@
 
 ## 1. Akciový screener – hodnotiaci model (Python + Excel)
 
-![Screener](obrazky/screener.png)
+![Screener](screener.png)
 
 Model hodnotí akcie na škále 0 – 100 v piatich oblastiach a výsledky zapisuje do prehľadnej Excel tabuľky s farebným škálovaním.
 
@@ -19,13 +19,13 @@ Model hodnotí akcie na škále 0 – 100 v piatich oblastiach a výsledky zapis
 
 ## 2. Mapa príležitostí – kvalita proti cene
 
-![Mapa príležitostí](obrazky/mapa-prilezitosti.png)
+![Mapa príležitostí](mapa-prilezitosti.png)
 
 Vizualizácia výstupu screenera: vodorovne skóre firmy, zvisle o koľko je férová hodnota nad aktuálnou cenou. Pravý horný kvadrant ukazuje kvalitné firmy, ktoré model vidí pod férovou hodnotou. Veľkosť bodu zodpovedá váhe v portfóliu, oranžové body sú kandidáti zo screenera.
 
 ## 3. Portfóliový dashboard (HTML, JavaScript)
 
-![Dashboard](obrazky/dashboard.png)
+![Dashboard](dashboard.png)
 
 Webová aplikácia, ktorá spája dáta z brokera (Trading 212), trhové dáta (Yahoo Finance), výstup screenera a makro prehľad.
 
